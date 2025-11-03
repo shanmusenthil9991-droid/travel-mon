@@ -1,0 +1,36 @@
+body{
+    background-image: url("gallbaac.jpg");
+    background-attachment: fixed;
+    background-repeat: no-repeat;
+    background-size: 100%;
+}
+nav{
+    position: sticky;
+    top: 0px;
+}   
+.four{
+    display: inline;
+    padding-left:55px;
+}
+.three{
+    display: inline;
+    color: white;
+}
+div{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-wrap: wrap;
+}
+div button img{
+    width: 400px;
+    height: 300px;
+    border-radius: 13px;
+    border: 2px solid;
+    margin: 10px;
+}
+button{
+    font-size: x-large;
+}
+    
+  

@@ -1,0 +1,44 @@
+body{
+    background-image: url("CON BAC 2.jpg");
+    background-attachment: fixed;
+    background-repeat: no-repeat;
+    background-size: 100%;
+}
+nav{
+    position: sticky;
+    top: 0px;
+}   
+.four{
+    display: inline;
+    padding-left:35px;
+    
+}
+.three{
+    display: inline;
+    color: white;
+}
+video{
+    width:100%;
+}
+abbr{
+    text-decoration: none;
+}
+button img{
+    width: 400px;
+    height: 300px;
+    border-radius: 13px;
+    border: 2px solid;
+    margin: 20px;
+}
+.five{
+    margin-left: 0PX;
+    margin-top: 50px;
+    width: 1485px;
+    height: 1000px;
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: center;
+    border-color: aliceblue;
+    background-color:none;
+}

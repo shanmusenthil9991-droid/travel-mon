@@ -1,0 +1,56 @@
+body{
+    background-image: url("ISL BAC.jpg");
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+    background-size: 100%;}
+nav{
+    position: sticky;
+    top: 0px;
+}    
+h1{
+   margin-top: 10px;
+   margin-left:575px;
+   
+}
+.one{
+    margin-top: 25px;
+    margin-left:325px;
+    color:black;
+}
+.two{
+    margin-left:650px;
+    color:black;
+}
+nav{
+    color: black;    
+}
+.four{
+    display: inline;
+    padding-left:55px;
+     
+}
+.three{
+    display: inline;
+    color: white;
+}
+div{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-wrap: wrap;
+    margin-top:30px;
+}
+div button img {
+    width: 500px;
+    height: 300px;
+    border-radius: 13px;
+    border: 2px solid;
+    margin: 30px;   
+}
+h2{
+    margin-left:10px;
+}
+a{
+    text-decoration: none;
+}
+

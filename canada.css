@@ -1,0 +1,48 @@
+body{
+    background-image: url("canada bac.png");
+    background-attachment: fixed;
+    background-repeat: no-repeat;
+    background-size: 100%;}
+nav{
+    position: sticky;
+    top: 0px;
+}   
+.four{
+    display: inline;
+    padding-left:25px;
+      
+}
+.three{
+    display: inline;
+    color: white;
+}
+img{
+    margin-top: 40px;
+    margin-left:470px;
+    width: 500px;
+    height: 500px;
+    border: 6px;
+    border-color: black;
+    border-style: solid;
+}  
+.one{
+    margin-left: 580px;
+    font-size: xx-large;
+    margin-top: 10px;
+} 
+h3{
+    margin-left: 100px;
+}
+DIV{
+    margin-left: 650px;
+    font-size: xx-large;
+    margin-top: 10px;
+}
+#two{
+    margin-left:480px;
+    font-size: xx-large;
+    margin-top: 10px;
+}
+a{
+    text-decoration: none;
+}

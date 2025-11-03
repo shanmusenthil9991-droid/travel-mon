@@ -1,0 +1,19 @@
+body{
+    background-image: url("book bac3.jpg");
+    background-attachment: fixed;
+    background-repeat: no-repeat;
+    background-size: 100%;}
+nav{
+    position: sticky;
+    top: 0px;  
+    
+}
+.four{
+    display: inline;
+    padding-left:25px;
+      
+}
+.three{
+    display: inline;
+    color: white;
+}

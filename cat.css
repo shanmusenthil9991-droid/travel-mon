@@ -1,0 +1,35 @@
+body{
+    background-image: url("cat back.jpg");
+    background-repeat: no-repeat;
+    background-size: 100%;}
+nav{
+    position: sticky;
+    top: 0px;
+}       
+.four{
+    display: inline;
+    padding-left:55px;
+}
+.three{
+    display: inline;
+    color: white;
+}
+div{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-wrap: wrap;
+    margin-top:30px;
+}
+div button img{
+    width: 500px;
+    height: 300px;
+    border-radius: 13px;
+    border: 2px solid;
+    margin: 30px;
+
+}
+a{
+    text-decoration: none;
+}
+   
